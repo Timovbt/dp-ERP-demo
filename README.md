@@ -1,6 +1,6 @@
 # Dareplane VEP/ERP Demo
 
-This repository contains documentation and resources to set up a demo of a simple visualisation of averaged ERP or VEP EEG data. This setup makes use of the [Dareplane](https://bsdlab.github.io/Dareplane/main.html) platform. A demo can be done with any LSL stream containing EEG data, only ANTNeuro is implemented here, but with modifications to the sampling frequency, selected channels and stream name other amplifiers can also be used. For the mockup-demo the `dp-mockup-streamer` is used (but this is only recommended for testing purposes, as the random data shows no VEP or P300 responses)
+This repository contains documentation and resources to set up a demo of a simple visualisation of averaged ERP or VEP responses using EEG-data. This setup makes use of the [Dareplane](https://bsdlab.github.io/Dareplane/main.html) platform. A demo can be done with any LSL stream containing EEG data, only ANTNeuro is implemented here, but with modifications to the sampling frequency, selected channels and stream name other amplifiers can also be used. For the mockup-demo the `dp-mockup-streamer` is used (but this is only recommended for testing purposes, as the random data shows no VEP or P300 responses)
 
 ## Setup
 
