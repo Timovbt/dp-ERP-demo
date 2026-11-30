@@ -7,22 +7,22 @@ This repository contains documentation and resources to set up a demo of a simpl
 1. Make a [conda](https://www.anaconda.com/download) environment with Python 3.12 as follows:
 
 ```
-conda create --name dp-vep-demo python=3.12.15
+conda create --name dp-erp-demo python=3.12.15
 ```
 
-2. Activate the `dp-vep-demo` conda environment as follows:
+2. Activate the `dp-erp-demo` conda environment as follows:
 
 ```
-conda activate dp-vep-demo
+conda activate dp-erp-demo
 ```
 
 3. Run the setup scripts to download all required modules. note: The setup script provided is meant for an ANT Neuro setup, however this demo will also work with other setups, provided that the lsl stream, selecteda channels and sampling frequency are given.
 
 ```
-python setup_VEP_demo_antneuro.py
+python setup_ERP_demo_antneuro.py
 ```
 
-4. After downloading the modules using the setup script, install all the requirements of each of the downloaded Dareplane modules (control room, LSL recorder, speller, decoder, potentially mockup stream). Do so by changing the directory to the module root that contains the `requirements.txt` and do the following, still from within the active `dp-vep-demo` environment:
+4. After downloading the modules using the setup script, install all the requirements of each of the downloaded Dareplane modules (control room, LSL recorder, speller, decoder, potentially mockup stream). Do so by changing the directory to the module root that contains the `requirements.txt` and do the following, still from within the active `dp-erp-demo` environment:
 
 ```
 pip install -r requirements.txt
@@ -44,10 +44,10 @@ python setup_VEP_demo_antneuro.py
 
 ## Running the demo
 
-1. Activate the `dp-vep-demo` conda environment as follows:
+1. Activate the `dp-erp-demo` conda environment as follows:
 
 ```
-conda activate dp-vep-demo
+conda activate dp-erp-demo
 ```
 
 3. In the control room directory, find the file `run_VEP_demo'. In it is a Python command to start the control room. Run it from the control room root (or execute the .ps1 or .sh file directly):
